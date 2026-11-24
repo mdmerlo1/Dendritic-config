@@ -5,16 +5,16 @@
 { config, pkgs, ... }:
 
 {
-  imports =
+  imports = # migrated
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
     ];
 
   # Bootloader.
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
+  boot.loader.systemd-boot.enable = true; # migrated
+  boot.loader.efi.canTouchEfiVariables = true; # migrated
 
-  networking.hostName = "nixos"; # Define your hostname.
+  networking.hostName = "nixos"; # Define your hostname. # migrated
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
   # Configure network proxy if necessary
@@ -22,15 +22,15 @@
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
   # Enable networking
-  networking.networkmanager.enable = true;
+  networking.networkmanager.enable = true; #migrated
 
   # Set your time zone.
-  time.timeZone = "America/New_York";
+  time.timeZone = "America/New_York"; # migrated
 
   # Select internationalisation properties.
-  i18n.defaultLocale = "en_US.UTF-8";
+  i18n.defaultLocale = "en_US.UTF-8"; # migrated
 
-  i18n.extraLocaleSettings = {
+  i18n.extraLocaleSettings = { # migrated
     LC_ADDRESS = "en_US.UTF-8";
     LC_IDENTIFICATION = "en_US.UTF-8";
     LC_MEASUREMENT = "en_US.UTF-8";
@@ -43,23 +43,23 @@
   };
 
   # Configure keymap in X11
-  services.xserver.xkb = {
+  services.xserver.xkb = { #migrated
     layout = "us";
     variant = "";
   };
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
-  users.users.mdm862 = {
+  users.users.mdm862 = { #migrated
     isNormalUser = true;
     description = "Matthew";
     extraGroups = [ "networkmanager" "wheel" ];
     packages = with pkgs; [];
   };
 
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.settings.experimental-features = [ "nix-command" "flakes" ]; # migrated
 
   # Allow unfree packages
-  nixpkgs.config.allowUnfree = true;
+  nixpkgs.config.allowUnfree = true; # migrated
 
   # List packages installed in system profile. To search, run:
   # $ nix search wget
@@ -79,7 +79,7 @@
   #   enableSSHSupport = true;
   # };
   
-  programs.git = {
+  programs.git = { # migrated
 	enable = true;
 	package = pkgs.gitFull;
   };
@@ -89,7 +89,7 @@
   # List services that you want to enable:
 
   # Enable the OpenSSH daemon.
-  services.openssh.enable = true;
+  services.openssh.enable = true; # migrated
 
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];
@@ -103,6 +103,6 @@
   # this value at the release version of the first install of this system.
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
-  system.stateVersion = "25.11"; # Did you read the comment?
+  system.stateVersion = "25.11"; # Did you read the comment? # migrated
 
 }

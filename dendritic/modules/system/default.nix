@@ -5,6 +5,7 @@
 			networking
 			bootloader
 			imports
+			nix-settings
 		];
 	in {
 		imports = modules;
