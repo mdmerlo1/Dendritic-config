@@ -1,0 +1,2 @@
+export SOME="some"
+export SOMETHING="else"

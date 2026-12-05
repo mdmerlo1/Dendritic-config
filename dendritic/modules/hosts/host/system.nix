@@ -5,6 +5,7 @@
 			vim
 			neovim
 			fastfetch
+			kitty
 		];
 	};
 }

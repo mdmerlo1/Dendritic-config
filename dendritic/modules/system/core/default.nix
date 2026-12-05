@@ -1,8 +1,7 @@
 { self, ... }: {
-	flake.nixosModules.system = { ... }: let
+	flake.nixosModules.core = { ... }: let
 		modules = with self.nixosModules; [
 			user
-			networking
 			bootloader
 			imports
 			nix-settings
