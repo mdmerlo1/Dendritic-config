@@ -18,6 +18,7 @@
 				some = "nvim";
 				ff = lib.getExe pkgs.fastfetch;
 				cat = lib.getExe pkgs.bat;
+				lst = lib.getExe pkgs.tree;
 			};
 			zshrc.content = ''
 				export SOME=some
