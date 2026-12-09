@@ -28,17 +28,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1794672526,
-        "narHash": "sha256-r6vKRLhiij+fNQdDY2XhmYH+KtqXDWTGEjUR28FFQ1c=",
-        "ref": "refs/heads/main",
-        "rev": "24e78099cc14da3ee732719a6d5fdab150fa52c5",
-        "revCount": 7,
-        "type": "git",
-        "url": "https://git.voidarc.co.uk/adumh00man/hyprland-dendritic"
+        "lastModified": 1796768326,
+        "narHash": "sha256-prlJDq4mv2eQna3pScQn22KD5JClCbJ+DG+MGjzv5e0=",
+        "owner": "mdmerlo1",
+        "repo": "hyprland-dendritic",
+        "rev": "02f9948d0c42c6859bd58bfac4568dc3d5b15318",
+        "type": "github"
       },
       "original": {
-        "type": "git",
-        "url": "https://git.voidarc.co.uk/adumh00man/hyprland-dendritic"
+        "owner": "mdmerlo1",
+        "repo": "hyprland-dendritic",
+        "type": "github"
       }
     },
     "import-tree": {
