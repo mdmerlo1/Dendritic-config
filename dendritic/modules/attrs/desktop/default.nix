@@ -1,6 +1,6 @@
 { moduleWithSystem, self, ... }: {
 	flake.nixosModules.desktop = moduleWithSystem ({ pkgs, ... }: let
-		modules = with self.nixosMOdules; [
+		modules = with self.nixosModules; [
 			core
 			networking
 			hyprland
