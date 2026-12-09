@@ -11,5 +11,7 @@
 			lazygit
 			gh
 		];
+
+		hardware.gaphics.enable = true;
 	});
 }
