@@ -18,6 +18,29 @@
         "type": "github"
       }
     },
+    "hyprland": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "wrappers": [
+          "wrappers"
+        ]
+      },
+      "locked": {
+        "lastModified": 1794672526,
+        "narHash": "sha256-r6vKRLhiij+fNQdDY2XhmYH+KtqXDWTGEjUR28FFQ1c=",
+        "ref": "refs/heads/main",
+        "rev": "24e78099cc14da3ee732719a6d5fdab150fa52c5",
+        "revCount": 7,
+        "type": "git",
+        "url": "https://git.voidarc.co.uk/adumh00man/hyprland-dendritic"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.voidarc.co.uk/adumh00man/hyprland-dendritic"
+      }
+    },
     "import-tree": {
       "locked": {
         "lastModified": 1788467110,
@@ -83,6 +106,7 @@
     "root": {
       "inputs": {
         "flake-parts": "flake-parts",
+        "hyprland": "hyprland",
         "import-tree": "import-tree",
         "nixpkgs": "nixpkgs",
         "wrappers": "wrappers"

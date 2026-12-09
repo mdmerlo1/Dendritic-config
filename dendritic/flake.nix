@@ -7,6 +7,14 @@
 		flake-parts.url = "github:hercules-ci/flake-parts";
 		import-tree.url = "github:vic/import-tree";
 
+		hyprland = {
+			url = "github:mdmerlo1/hyprland-dendritic";
+			inputs = {
+				nixpkgs.follows = "nixpkgs";
+				wrappers.follows = "wrappers";
+			};
+		};
+
 		wrappers.url    = "github:nix-community/nix-wrapper-modules";
 	};
 

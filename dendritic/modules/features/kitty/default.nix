@@ -5,7 +5,7 @@
 		];
 	});
 
-	perSystem = { pkgs, lib,... }: {
+	perSystem = { pkgs, lib, ... }: {
 		packages.kitty = inputs.wrappers.wrappers.kitty.wrap {
 			inherit pkgs;
 		};

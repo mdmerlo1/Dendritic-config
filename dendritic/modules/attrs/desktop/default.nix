@@ -7,6 +7,7 @@
 		modules = with self.nixosModules; [
 			core
 			networking
+			hyprland
 		];
 	in {
 		imports = modules;
@@ -14,5 +15,7 @@
 		environment.systemPackages = with pkgs; [
 			lazygit
 		];
+
+		hardware.graphics.enable = true;
 	});
 }
