@@ -12,6 +12,6 @@
 			gh
 		];
 
-		hardware.gaphics.enable = true;
+		hardware.graphics.enable = true;
 	});
 }
