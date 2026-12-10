@@ -22,7 +22,7 @@
 			};
 			zshrc.content = ''
 				export SOME=some
-				alias lg="$lib.getExe pkgs.lazygit}"
+				alias lg="${lib.getExe pkgs.lazygit}"
 			'';
 		};
 	};
