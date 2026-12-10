@@ -9,6 +9,7 @@
 	perSystem = { inputs', pkgs, self', ... }: {
 		packages.hyprland = inputs'.hyprland.packages.default.override {
 			runtimePkgs = {
+				kitty = self'.packages.kitty;
 			};
 		};
 	};
