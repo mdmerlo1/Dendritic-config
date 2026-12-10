@@ -16,13 +16,13 @@
 			inherit pkgs;
 			zshAliases = {
 				some = "nvim";
-				lg = "lazygit";
 				ff = lib.getExe pkgs.fastfetch;
 				cat = lib.getExe pkgs.bat;
 				lst = lib.getExe pkgs.tree;
 			};
 			zshrc.content = ''
 				export SOME=some
+				alias lg="$lib.getExe pkgs.lazygit}"
 			'';
 		};
 	};
