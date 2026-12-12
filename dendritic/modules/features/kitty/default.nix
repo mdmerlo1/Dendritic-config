@@ -8,6 +8,10 @@
 	perSystem = { pkgs, lib, ... }: {
 		packages.kitty = inputs.wrappers.wrappers.kitty.wrap {
 			inherit pkgs;
+			package = pkgs.kitty;
+			settings = {
+				include = ./kitty.conf;
+			};
 		};
 	};
 }
