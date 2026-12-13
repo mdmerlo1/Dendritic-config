@@ -1,5 +1,5 @@
 { ... }: {
-	flake.nixosModules.fonts = { ... }: {
+	flake.nixosModules.fonts = { pkgs, ... }: {
 		fonts = {
 			packages = with pkgs; [
 				fira-code
