@@ -18,9 +18,8 @@
 				size = 10;
 			};	
 			settings = {
-				/*font_family = "family='Fira Code' style=Regular variable_name=FiraCodeRoman features='cv05=1 cv10=1 cv14=1 cv18=1 cv24=1 cv25=1 cv26=1 cv30=1 cv32=1 +ss03 +ss05 +ss07 +ss09'";*/
 				font_size = 10;
-				font_features = "FiraCodeRoman-Regular +cv05 +cv10 +cv14 +cv18 +cv24 +cv25 +cv26 +cv30 +cv32 +ss03 +ss05 +ss07 +ss09";
+				font_features = "FiraCodeNFM-Reg +cv05 +cv10 +cv14 +cv18 +cv24 +cv25 +cv26 +cv30 +cv32 +ss03 +ss05 +ss07 +ss09";
 				
 				cursor = "#FDF6D4";
 				cursor_text_color = "#16183D";
