@@ -10,6 +10,7 @@
 		packages.hyprland = inputs'.hyprland.packages.default.override {
 			runtimePkgs = {
 				kitty = self'.packages.kitty;
+				hyprpaper = self'.packages.hyprpaper;
 			};
 		};
 	};
