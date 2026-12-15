@@ -8,8 +8,14 @@
 	perSystem = { pkgs, ... }: {
 		packages.hyprpaper = let
 			config-file = builtins.toFile "hyprpaper.conf" ''
-				preload = ${./wallpapers/wuhu_island.png}
-				wallpaper = eDP-1, ${./wallpapers/wuhu_island.png}
+				splash = false
+
+				wallpaper {
+					monitor = eDP-1
+
+					path = ${./wallpapers/wuhu_island.png}
+					fit_mode = cover
+				}
 			'';
 		in
 			inputs.wrappers.lib.wrapPackage ({ ... }: {

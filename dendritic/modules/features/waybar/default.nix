@@ -4,8 +4,4 @@
 			waybar
 		];
 	});
-
-	perSystem = { pkgs, lib, ... }: {
-		inherit pkgs;
-		"style.css".path = ./style.css;
-		configFile.content
+}
