@@ -1,0 +1,65 @@
+{
+	"network": {
+		"format-wifi": " {signalStrength}%",
+		"tooltip-format": "{essid}\n{ipaddr}/{cidr}",
+		"format-disconnected": "Disconnected"
+	},
+	"cpu": {
+		"format": " {usage}%",
+		"tooltip": false
+	},
+	"memory": {
+		"interval": 5,
+		"format": " {}%"
+	},
+	"temperature": {
+		"critical-threshold": 80,
+		"format": " {temperatureC}℃",
+		"tooltip": false
+	},
+	"hyprland/workspaces": {
+		"format": "{icon}",
+		"format-icons": {
+			"1": "一", // ichi
+			"2": "二", // ni
+			"3": "三", // san
+			"4": "四", // shi/yon
+			"5": "五", // go
+			"6": "六", // roku
+			"7": "七", // shichi/nana
+			"8": "八", // hachi
+			"9": "九", // kyū/ku
+			"10": "十" // jū
+		}
+	},
+	"custom/volume": {
+		"exec": "@volumeScript@",
+		"return-type": "json",
+		"interval": 1,
+		"signal": 3
+	},
+	"battery": {
+		"bat": "BAT0",
+		"interval": 5,
+		"states": {
+			"warning": 15
+		},
+		"events": {
+			"on-discharging-warning": "notify-send -u normal 'Low Battery'"
+		},
+		"format": "{capacity}% {icon}",
+		"format-icons": [ "", "", "", "", ""]
+	},
+	"custom/battery": {
+		"tooltip": true,
+		"exec": "@batteryScript@",
+		"interval": 5,
+		"return-type": "json"
+	},
+	"clock": {
+		"format": " {:%H:%M}",
+		"interval": 60,
+		"tooltip": true,
+		"tooltip-format": "{:%d %b %Y}"
+	}
+}

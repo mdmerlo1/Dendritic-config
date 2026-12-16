@@ -16,6 +16,10 @@
 		};
 
 		wrappers.url    = "github:nix-community/nix-wrapper-modules";
+		zen-browser = {
+			url = "github:0xc000022070/zen-browser-flake";
+			inputs.nixpkgs.follows = "nixpkgs";
+		};
 	};
 
 	outputs = inputs:

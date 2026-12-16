@@ -1,0 +1,82 @@
+* {
+	min-height: 0;
+}
+
+#waybar {
+	font-family: "A-OTF Shin Go Pro B";
+	font-feature-settings: "cv10, cv14, cv24, cv25, cv26, cv30, cv32, ss03, ss05, ss07, ss10";
+	font-size: 11;
+	font-weight: 900;
+}
+
+.modules-left {
+	padding: 0px 10px;
+}
+
+.modules-center {
+	border-top: 1px solid #8CFFFB;
+	border-bottom: 1px solid #8CFFFB;
+}
+
+.modules-right {
+	padding: 0px 10px;
+}
+
+window#waybar {
+	background-color: #16183D;
+	color: #FDF6D4;
+	border: 1px solid #8CFFFB;
+}
+
+#workspaces button {
+	color: #FDF6D4;
+	border-radius: 0px;
+	padding: 5px 4.5px;
+}
+
+#workspaces button.focused, #workspaces button.active {
+	background-color: #161E4D;
+	color: #8CFFFB;
+	border: 1px solid #AA46F1;
+}
+
+#workspaces button:hover {
+	background: #FDF6D4;
+	color: #16183D;
+	border: 1px solid #8CFFFB;
+}
+
+menu {
+	border: 1px solid #AA46F1;
+	border-radius: 0px;
+	background: #16183D;
+	color: #FDF6D4;
+}
+
+menuitem {
+	font-family: "A-OTF Shin Go Pro B";
+	font-feature-settings: "cv10, cv14, cv24, cv25, cv26, cv30, cv32, ss03, ss05, ss07, ss10";
+	font-size: 11px;
+	font-weight: 900;
+	border-radius: 0px;
+}
+
+menuitem:hover {
+	background: #8CFFFB;
+	color: #161E4D;
+}
+
+tooltip {
+	border: 1px solid #AA46F1;
+	border-radius: 0px;
+	background: #16183D;
+}
+
+tooltip label {
+	font-family: "A-OTF Shin Go Pro B";
+	font-feature-settings: "cv10, cv14, cv24, cv25, cv26, cv30, cv32, ss03, ss05, ss07, ss10";
+	font-size: 11px;
+	font-weight: 900;
+	color: #FDF6D4;
+	min-height: 0;
+}

@@ -11,6 +11,7 @@
 			runtimePkgs = {
 				kitty = self'.packages.kitty;
 				hyprpaper = self'.packages.hyprpaper;
+				waybar = self'.packages.waybar;
 			};
 		};
 	};
