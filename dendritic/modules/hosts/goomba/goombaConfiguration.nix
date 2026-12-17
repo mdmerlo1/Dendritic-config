@@ -4,6 +4,7 @@
 			vim
 			git
 			gh
+			firefox
 		];
 		
 		networking = {

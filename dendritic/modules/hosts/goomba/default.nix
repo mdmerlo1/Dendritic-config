@@ -5,6 +5,7 @@
 			desktop
 			zsh
 			kitty
+			zen-browser
 		];
 	};
 }
