@@ -49,11 +49,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797354158,
-        "narHash": "sha256-OB5/1gLeFtbCHD9Cn22XD+s4gZJQ1JUky3hOOOcT/fQ=",
+        "lastModified": 1797484525,
+        "narHash": "sha256-r76Vld2FtXIzoR7uNssBOW9LQXAXSE7n8tRGmrTPAFk=",
         "owner": "mdmerlo1",
         "repo": "hyprland-dendritic",
-        "rev": "8d44f152f1e918d19320f525a906ee1cf47bb918",
+        "rev": "85137a94f8861f09b1ecc7d56649c3b5f9a8a9df",
         "type": "github"
       },
       "original": {
