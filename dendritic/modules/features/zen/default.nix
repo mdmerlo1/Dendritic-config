@@ -1,13 +1,7 @@
 { inputs, moduleWithSystem, ... }: {
 	flake.nixosModules.zen-browser = moduleWithSystem ({ pkgs, self', ... }: {
-		nixpkgs.overlays = [
-			(final: prev: {
-				zen-browser = self'.packages.zen-browser;
-			})
-		];
-
 		environment.systemPackages = [
-			pkgs.zen-browser
+			self'.packages.zen-browser
 		];
 	});
 

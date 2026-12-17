@@ -4,6 +4,7 @@
 			core
 			networking
 			hyprland
+			zen-browser
 		];
 	in {
 		imports = modules;
