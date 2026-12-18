@@ -13,7 +13,7 @@
 				wallpaper {
 					monitor = eDP-1
 
-					path = ${./wallpapers/wuhu_island.png}
+					path = ${./wallpapers/pixel.png}
 					fit_mode = cover
 				}
 			'';
